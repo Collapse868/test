@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js"></script>
+    <title>Document</title>
+</head>
+<body>
+    <button class="head-btn" onclick="toggleBasket()">
+    <i class="fas fa-shopping-cart"></i> Корзина
+    <span id="BasketCount" class="basket-count">0</span>
+</button>
+
+<!-- Модальное окно корзины -->
+<div id="basketModal" class="basket-modal">
+    <div class="basket-modal-content">
+        <div class="basket-header">
+            <h2>Ваш заказ</h2>
+            <button class="close-btn" onclick="toggleBasket()">&times;</button>
+        </div>
+        
+        <div id="basketItems" class="basket-items">
+            <!-- Товары будут добавляться сюда -->
+            <div class="empty-basket">
+                <i class="fas fa-shopping-basket"></i>
+                <p>Корзина пуста</p>
+            </div>
+        </div>
+        
+        <div class="basket-footer">
+            <div class="basket-total">
+                <span>Итого:</span>
+                <span id="basketTotalPrice">0 ₽</span>
+            </div>
+            <button class="checkout-btn" onclick="checkout()">Оформить заказ</button>
+        </div>
+    </div>
+</div>
+</body>
+</html>
